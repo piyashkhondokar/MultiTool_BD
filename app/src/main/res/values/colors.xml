@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Gradient Colors -->
+    <color name="grad_start">#1e3c72</color>
+    <color name="grad_end">#2a5298</color>
+
+    <!-- Button Colors -->
+    <color name="btn_blue">#00BCD4</color>
+    <color name="btn_blue_dark">#0097A7</color>
+    <color name="btn_orange">#FF9800</color>
+    <color name="btn_orange_dark">#F57C00</color>
+    <color name="btn_purple">#9C27B0</color>
+    <color name="btn_purple_dark">#7B1FA2</color>
+    <color name="btn_teal">#009688</color>
+    <color name="btn_teal_dark">#00796B</color>
+    <color name="btn_pink">#E91E63</color>
+    <color name="btn_pink_dark">#C2185B</color>
+
+    <!-- Calculator Specific -->
+    <color name="calc_num">#424242</color>
+    <color name="calc_num_dark">#212121</color>
+    <color name="calc_op">#FF9800</color>
+    <color name="calc_op_dark">#E65100</color>
+    <color name="calc_display">#1A1A1A</color>
+</resources>
